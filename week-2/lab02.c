@@ -27,13 +27,13 @@ int main()
 // for (int j = 0; j < 10; j++){
 //     printf("%d\n", j);
 // }
-char line[20];
-while (1){
-    fgets(line, 20, stdin);
-    int b = atoi(line);
-    if (b == 0){
-        break;
-    }
-}
+// char line[20];
+// while (1){
+//     fgets(line, 20, stdin);
+//     int b = atoi(line);
+//     if (b == 0){
+//         break;
+//     }
+// }
 
 }
